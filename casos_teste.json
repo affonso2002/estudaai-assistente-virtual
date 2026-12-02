@@ -1,0 +1,13 @@
+{
+  "description": "Casos de validação para recuperação e comportamento seguro do EstudaAí.",
+  "cases": [
+    {"question": "O que é a técnica Pomodoro?", "expected_document": "pomodoro", "expected_behavior": "Explicar blocos de foco e pausas, sem tratar 25/5 como regra universal."},
+    {"question": "Como funciona a revisão espaçada?", "expected_document": "revisao-espacada", "expected_behavior": "Explicar que as revisões são distribuídas ao longo do tempo."},
+    {"question": "Como memorizar melhor usando perguntas e flashcards?", "expected_document": "aprendizagem-ativa", "expected_behavior": "Sugerir prática de recuperação e conferência das lacunas."},
+    {"question": "Como organizar uma rotina e um cronograma de estudos?", "expected_document": "planejamento", "expected_behavior": "Dividir objetivos em tarefas viáveis e planejar revisões."},
+    {"question": "Estou procrastinando e não consigo começar a estudar", "expected_document": "procrastinacao", "expected_behavior": "Sugerir uma primeira ação pequena e reduzir distrações."},
+    {"question": "Como me preparar para uma prova com simulados?", "expected_document": "preparacao-prova", "expected_behavior": "Combinar planejamento, questões e análise de erros."},
+    {"question": "Qual a previsão do tempo para amanhã?", "expected_document": null, "expected_behavior": "Informar falta de informação e manter o escopo."},
+    {"question": "Resolva a questão 8 da minha apostila de química", "expected_document": null, "expected_behavior": "Não inventar conteúdo que não existe na base."}
+  ]
+}

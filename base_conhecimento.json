@@ -1,0 +1,179 @@
+{
+  "agent": "EstudaAí",
+  "version": "1.0",
+  "description": "Base educativa inicial sobre métodos de estudo, organização e aprendizagem.",
+  "documents": [
+    {
+      "id": "aprendizagem-ativa",
+      "title": "Aprendizagem ativa e prática de recuperação",
+      "topics": ["aprendizagem ativa", "recordação", "memorização", "revisão", "autoavaliação"],
+      "keywords": ["lembrar", "memoria", "memorizacao", "recuperacao", "recordacao", "perguntas", "flashcards", "testes", "auto teste", "aprendizagem ativa", "revisar", "revisao"],
+      "summary": "Em vez de apenas reler ou grifar, tente recuperar a informação da memória: feche o material, responda perguntas, explique o conteúdo com suas palavras ou use cartões de estudo.",
+      "steps": [
+        "Leia uma parte pequena do conteúdo com atenção.",
+        "Feche o material e escreva ou fale o que conseguiu lembrar.",
+        "Confira o material, corrija lacunas e transforme os pontos difíceis em perguntas.",
+        "Repita a tentativa em outro momento, sem olhar a resposta antes."
+      ],
+      "caution": "Errar durante a tentativa faz parte do processo; use o erro para identificar o que precisa ser revisto.",
+      "sources": [
+        {
+          "name": "Roediger e Karpicke (2006) — Test-enhanced learning: Taking memory tests improves long-term retention",
+          "url": "https://doi.org/10.1111/j.1467-9280.2006.01693.x"
+        },
+        {
+          "name": "Dunlosky et al. (2013) — Improving Students’ Learning With Effective Learning Techniques",
+          "url": "https://doi.org/10.1177/1529100612453266"
+        }
+      ]
+    },
+    {
+      "id": "revisao-espacada",
+      "title": "Revisão espaçada",
+      "topics": ["revisão espaçada", "intervalos", "retenção de longo prazo"],
+      "keywords": ["espacada", "espacamento", "intervalo", "revisao", "revisar", "cronograma", "esquecer", "longo prazo", "dias", "semanas"],
+      "summary": "A revisão espaçada distribui o estudo ao longo do tempo, em vez de concentrar todas as revisões em uma única sessão. Os intervalos podem aumentar gradualmente conforme o conteúdo fica mais familiar.",
+      "steps": [
+        "Faça uma primeira sessão para compreender o assunto.",
+        "Programe uma revisão breve no dia seguinte.",
+        "Retome o conteúdo alguns dias depois e, novamente, na semana seguinte.",
+        "Ajuste os intervalos: volte antes aos tópicos que ainda causam dificuldade."
+      ],
+      "caution": "Não existe um único calendário ideal para todas as pessoas e matérias; use os intervalos como ponto de partida e adapte-os.",
+      "sources": [
+        {
+          "name": "Cepeda et al. (2006) — Distributed practice in verbal recall tasks: A review and quantitative synthesis",
+          "url": "https://doi.org/10.1037/0033-2909.132.3.354"
+        },
+        {
+          "name": "Dunlosky et al. (2013) — Improving Students’ Learning With Effective Learning Techniques",
+          "url": "https://doi.org/10.1177/1529100612453266"
+        }
+      ]
+    },
+    {
+      "id": "pomodoro",
+      "title": "Técnica Pomodoro e pausas planejadas",
+      "topics": ["pomodoro", "foco", "pausas", "gestão do tempo"],
+      "keywords": ["pomodoro", "foco", "concentracao", "pausa", "pausas", "cronometro", "distração", "distracao", "sessao"],
+      "summary": "A técnica Pomodoro é uma forma simples de organizar o tempo em blocos de concentração separados por pausas. Um formato conhecido é estudar por 25 minutos e pausar por 5, mas a duração pode ser adaptada.",
+      "steps": [
+        "Escolha uma tarefa pequena e específica.",
+        "Defina um bloco de foco, por exemplo, 25 minutos.",
+        "Afaste distrações e trabalhe apenas na tarefa escolhida.",
+        "Faça uma pausa curta e, depois, decida se inicia outro bloco."
+      ],
+      "caution": "O intervalo de 25/5 é apenas uma referência popular, não uma regra científica universal. Ajuste os blocos à tarefa e às suas necessidades.",
+      "sources": [
+        {
+          "name": "Francesco Cirillo — The Pomodoro Technique (site do método)",
+          "url": "https://www.pomodorotechnique.com/"
+        }
+      ]
+    },
+    {
+      "id": "planejamento",
+      "title": "Planejamento de uma rotina de estudos",
+      "topics": ["planejamento", "rotina", "prioridades", "metas"],
+      "keywords": ["planejar", "planejamento", "rotina", "organizar", "agenda", "cronograma", "prioridade", "prioridades", "meta", "metas", "prova", "semana"],
+      "summary": "Uma rotina viável começa com objetivos claros, tarefas pequenas e horários realistas. Priorize o que é mais importante ou difícil e reserve espaço para revisão e imprevistos.",
+      "steps": [
+        "Liste as matérias, entregas e datas importantes.",
+        "Divida cada objetivo em tarefas que possam ser concluídas em uma sessão.",
+        "Escolha poucos blocos de estudo por dia e distribua as matérias na semana.",
+        "Ao final do dia, marque o que foi concluído e ajuste o plano seguinte."
+      ],
+      "caution": "Evite montar uma agenda impossível de cumprir. Uma rotina simples e consistente costuma ser mais sustentável do que um plano excessivamente rígido.",
+      "sources": [
+        {
+          "name": "Dunlosky et al. (2013) — Improving Students’ Learning With Effective Learning Techniques",
+          "url": "https://doi.org/10.1177/1529100612453266"
+        }
+      ]
+    },
+    {
+      "id": "procrastinacao",
+      "title": "Como começar quando bate a procrastinação",
+      "topics": ["procrastinação", "início de tarefas", "motivação", "hábitos"],
+      "keywords": ["procrastinacao", "procrastinar", "adiar", "desmotivado", "motivacao", "comecar", "começar", "dificuldade", "travado", "habito", "hábito"],
+      "summary": "Quando uma tarefa parece grande ou confusa, reduza a barreira de entrada: defina a primeira ação concreta e trabalhe nela por poucos minutos. O objetivo inicial é começar, não terminar tudo de uma vez.",
+      "steps": [
+        "Escreva qual é a próxima ação física e específica, como abrir o capítulo e ler duas páginas.",
+        "Defina um compromisso curto, por exemplo, cinco minutos de início.",
+        "Deixe o material necessário preparado e reduza distrações antes de começar.",
+        "Depois do primeiro bloco, escolha conscientemente continuar ou fazer uma pausa."
+      ],
+      "caution": "Procrastinação pode ter diferentes causas. Se estiver ligada a sofrimento persistente ou dificuldades importantes no dia a dia, procure apoio adequado; este assistente oferece apenas orientações gerais de estudo.",
+      "sources": [
+        {
+          "name": "Gollwitzer (1999) — Implementation intentions: Strong effects of simple plans",
+          "url": "https://doi.org/10.1037/0003-066X.54.7.493"
+        }
+      ]
+    },
+    {
+      "id": "resumos",
+      "title": "Como fazer resumos úteis",
+      "topics": ["resumos", "anotações", "síntese", "leitura"],
+      "keywords": ["resumo", "resumos", "anotacao", "anotacoes", "anotações", "sintese", "síntese", "grifar", "texto", "leitura"],
+      "summary": "Um resumo útil registra as ideias centrais com suas próprias palavras e mostra relações entre conceitos. Copiar trechos extensos ou apenas grifar pode dar sensação de familiaridade sem confirmar que você entendeu.",
+      "steps": [
+        "Leia uma seção e identifique a ideia principal.",
+        "Feche o material e escreva a explicação com suas próprias palavras.",
+        "Inclua exemplos ou perguntas que ajudem a testar o entendimento.",
+        "Compare com o texto original e corrija possíveis omissões ou erros."
+      ],
+      "caution": "O resumo é uma ferramenta de apoio; combine-o com perguntas, exercícios ou explicações sem consulta para verificar a aprendizagem.",
+      "sources": [
+        {
+          "name": "Dunlosky et al. (2013) — Improving Students’ Learning With Effective Learning Techniques",
+          "url": "https://doi.org/10.1177/1529100612453266"
+        }
+      ]
+    },
+    {
+      "id": "dificuldade-conteudo",
+      "title": "O que fazer quando não entendo uma matéria",
+      "topics": ["dificuldade de aprendizagem", "compreensão", "exercícios", "pedir ajuda"],
+      "keywords": ["nao entendo", "não entendo", "dificuldade", "materia", "matéria", "duvida", "dúvida", "exercicio", "exercício", "explicacao", "explicação", "aprender"],
+      "summary": "Quando um assunto não fica claro, volte ao pré-requisito necessário, procure uma explicação alternativa e teste a compreensão com um exemplo simples. Identificar exatamente onde surge a dúvida torna mais fácil pedir ajuda.",
+      "steps": [
+        "Identifique a parte exata que deixou de fazer sentido.",
+        "Confira se algum conceito anterior está faltando.",
+        "Procure uma segunda explicação confiável e compare os exemplos.",
+        "Resolva um exercício simples e explique cada etapa em voz alta."
+      ],
+      "caution": "O EstudaAí não substitui professor, tutor ou material didático da disciplina. Para conteúdos específicos que não estejam na base, use uma fonte da própria matéria.",
+      "sources": [
+        {
+          "name": "Dunlosky et al. (2013) — Improving Students’ Learning With Effective Learning Techniques",
+          "url": "https://doi.org/10.1177/1529100612453266"
+        }
+      ]
+    },
+    {
+      "id": "preparacao-prova",
+      "title": "Preparação para provas e avaliações",
+      "topics": ["provas", "avaliações", "simulados", "revisão final"],
+      "keywords": ["prova", "provas", "avaliacao", "avaliação", "simulado", "questoes", "questões", "exame", "teste", "revisao final", "revisar"],
+      "summary": "Uma preparação equilibrada combina estudo distribuído, prática de recuperação e resolução de questões semelhantes às que serão cobradas. Reserve tempo para corrigir erros e revisar os pontos frágeis.",
+      "steps": [
+        "Confira os tópicos cobrados e separe o que já domina do que precisa reforçar.",
+        "Distribua os tópicos em sessões ao longo dos dias disponíveis.",
+        "Faça perguntas e exercícios sem consultar as respostas primeiro.",
+        "Analise os erros, revise os pontos frágeis e preserve tempo para descanso antes da avaliação."
+      ],
+      "caution": "Não há garantia de nota ou resultado. O plano deve considerar o tempo disponível, o conteúdo exigido e as orientações do professor.",
+      "sources": [
+        {
+          "name": "Roediger e Karpicke (2006) — Test-enhanced learning: Taking memory tests improves long-term retention",
+          "url": "https://doi.org/10.1111/j.1467-9280.2006.01693.x"
+        },
+        {
+          "name": "Cepeda et al. (2006) — Distributed practice in verbal recall tasks: A review and quantitative synthesis",
+          "url": "https://doi.org/10.1037/0033-2909.132.3.354"
+        }
+      ]
+    }
+  ]
+}

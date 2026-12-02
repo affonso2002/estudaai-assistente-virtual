@@ -1,0 +1,12 @@
+flowchart TD
+    A[Pessoa usuária] --> B[Interface Streamlit]
+    B --> C[Normalização da pergunta]
+    C --> D[Recuperação na base JSON]
+    D --> E{Há conteúdo relevante?}
+    E -- Não --> F[Resposta segura: informação insuficiente]
+    E -- Sim --> G{Ollama local disponível e habilitado?}
+    G -- Sim --> H[LLM local recebe apenas trechos recuperados]
+    G -- Não --> I[Resposta fundamentada por regras]
+    H --> J[Exibição da resposta e fontes]
+    I --> J
+    F --> J
